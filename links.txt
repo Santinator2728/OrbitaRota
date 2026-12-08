@@ -1,0 +1,31 @@
+Orbita Rota - Web and Mobile Game Development (UBI 2026/27)
+Santiago Guerrero Ortiz, 51394
+
+GAME
+Online version: https://orbitarota.netlify.app
+Source code: https://github.com/Santinator2728/OrbitaRota
+
+BASE CODE
+The code of the course worksheets (Fichas 2 to 8) was the starting point of the project.
+
+DOCUMENTATION AND ARTICLES I USED
+Three.js docs: https://threejs.org/docs/
+Three.js OrthographicCamera: https://threejs.org/docs/#api/en/cameras/OrthographicCamera
+Three.js InstancedMesh (to draw the tiles faster): https://threejs.org/docs/#api/en/objects/InstancedMesh
+Rapier getting started: https://rapier.rs/docs/user_guides/javascript/getting_started_js
+Rapier rigid bodies (gravity scale, sleeping): https://rapier.rs/docs/user_guides/javascript/rigid_bodies
+Rapier scene queries (raycast): https://rapier.rs/docs/user_guides/javascript/scene_queries
+Vite build (multi page): https://vite.dev/guide/build.html
+Fix Your Timestep (fixed step and interpolation): https://gafferongames.com/post/fix_your_timestep/
+Wang tiles / tileset types: https://www.boristhebrave.com/2013/07/14/tileset-roundup/
+MDN HTMLAudioElement: https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement
+MDN Autoplay guide: https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay
+MDN border-image: https://developer.mozilla.org/en-US/docs/Web/CSS/border-image
+MDN @font-face: https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face
+MDN image-rendering: https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering
+MDN CSS grid: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+MDN localStorage: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+MDN setInterval: https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval
+MDN createRadialGradient (drone glow): https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/createRadialGradient
+ffmpeg (to convert and edit the sounds): https://ffmpeg.org/documentation.html
+

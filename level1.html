@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Órbita Rota · Level 1</title>
+    <!-- VT323 (Google Fonts, licence OFL) for the terminal text; the game font is in menu.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
+    />
+    <style>
+      body { margin: 0; overflow: hidden; }
+      canvas { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="alarm" hidden></div>
+    <div id="hud">
+      <!-- top left: energy collected and oxygen tanks (lives) -->
+      <div id="status" class="panel">
+        <img id="scoreIcon" src="/assets/Sprites/Objects/energy_cell.png" alt="energy" />
+        <span id="scoreValue">0</span>
+        <div id="lives">
+          <img class="life" src="/assets/Sprites/Objects/oxygen_tank.png" alt="oxygen" />
+          <img class="life" src="/assets/Sprites/Objects/oxygen_tank.png" alt="oxygen" />
+          <img class="life" src="/assets/Sprites/Objects/oxygen_tank.png" alt="oxygen" />
+        </div>
+      </div>
+      <!-- top right: name of the level -->
+      <div id="levelName" class="panel">SECTOR 1 - HANGAR</div>
+      <!-- boss health: shown when the fight starts -->
+      <div id="bossBar" hidden>
+        <span id="bossName">CENTINELA</span>
+        <div id="bossTrack"><div id="bossFill"></div></div>
+      </div>
+      <!-- terminal messages of the station's computer (Tutorial script) -->
+      <div id="terminal" hidden></div>
+      <div id="pauseMenu" hidden>
+        <img class="title" src="/assets/Sprites/UI/title_paused.png" alt="Paused" />
+        <button id="btnResume">Resume</button>
+        <button id="btnMenu">Quit</button>
+      </div>
+    </div>
+    <script type="module" src="/src/Scenes/level1.js"></script>
+  </body>
+</html>

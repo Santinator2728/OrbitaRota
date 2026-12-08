@@ -1,0 +1,156 @@
+/* HUD of the levels */
+
+/* 1rem = 16px at 1920x1080 */
+html {
+  font-size: min(100vw / 120, 100vh / 67.5);
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none; /* clicks go to the game */
+  font-family: 'OrbitaRota', monospace;
+  font-size: 2rem;
+  color: #f4f1e8;
+}
+
+/* HUD panels (thinner) */
+#hud .panel {
+  position: absolute;
+  top: 1rem;
+  padding: 0 0.5rem;
+  border-width: 1.5rem;
+  border-image-width: 1.5rem;
+}
+
+/* top left: energy + tanks */
+#status {
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+#scoreIcon,
+.life {
+  height: 3rem;
+}
+
+#scoreValue {
+  min-width: 4.5rem;
+  color: #ffd84a;
+}
+
+#lives {
+  display: flex;
+  gap: 0.3rem;
+  padding-left: 0.8rem;
+  border-left: 0.2rem solid #404249;
+}
+
+/* top right: level name */
+#levelName {
+  right: 1rem;
+  line-height: 3rem;
+  font-size: 1.5rem;
+  color: #f0a020;
+}
+
+#pauseMenu {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background: rgba(10, 8, 20, 0.7);
+  pointer-events: auto;             /* the menu needs clicks */
+}
+
+#pauseMenu[hidden] {
+  display: none;
+}
+
+/* Boss health bar */
+#bossBar {
+  position: absolute;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40rem;
+  text-align: center;
+}
+
+#bossBar[hidden] {
+  display: none;
+}
+
+#bossName {
+  display: block;
+  font-size: 1.8rem;
+  text-shadow: 0.2rem 0.2rem 0 #131021;
+  letter-spacing: 0.3rem;
+  color: #ff6b5a;
+  margin-bottom: 0.4rem;
+}
+
+#bossTrack {
+  height: 1.4rem;
+  border: 0.2rem solid #ff6b5a;
+  background: #1a1827;
+}
+
+#bossFill {
+  width: 100%;
+  height: 100%;
+  background: #e43f26;
+  transition: width 0.3s;
+}
+
+/* Tutorial messages (one line, top centre) */
+#terminal {
+  position: absolute;
+  left: 50%;
+  top: 7rem;
+  transform: translateX(-50%);
+  font-family: 'VT323', monospace;
+  font-size: 2.6rem;
+  color: #33ff66;
+  text-shadow: 0.15rem 0 0 #000, -0.15rem 0 0 #000, 0 0.15rem 0 #000, 0 -0.15rem 0 #000;
+  white-space: nowrap;
+}
+
+#terminal[hidden] {
+  display: none;
+}
+
+/* blinking cursor */
+#terminal::after {
+  content: '_';
+  animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Runner alarm: red flash */
+#alarm {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: #ff1e1e;
+  opacity: 0.22;
+  animation: alarmPulse 1.1s steps(1) infinite;
+}
+
+#alarm[hidden] {
+  display: none;
+}
+
+@keyframes alarmPulse {
+  50% { opacity: 0; }
+}

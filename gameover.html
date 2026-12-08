@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Órbita Rota · Game Over</title>
+    <!-- VT323 (Google Fonts, licence OFL) for the terminal text; the game font is in menu.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
+    />
+  </head>
+  <body>
+    <div id="gui" class="gameover">
+      <!-- the text is written letter by letter by gameover.js -->
+      <div class="console">
+        <div id="message" class="terminal"></div>
+        <div id="buttons" class="buttons" hidden>
+          <button id="btnRetry">Try Again</button>
+          <button id="btnMenu">Main Menu</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/Scenes/gameover.js"></script>
+  </body>
+</html>

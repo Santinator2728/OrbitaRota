@@ -1,0 +1,130 @@
+/* Menus style (the UI images and the font were made with PixelLab) */
+
+/* game font (PixelLab) */
+@font-face {
+  font-family: 'OrbitaRota';
+  src: url('/assets/Fonts/orbita_rota.ttf');
+}
+
+/* 1rem = 16px at 1920x1080 */
+html {
+  font-size: min(100vw / 120, 100vh / 67.5);
+}
+
+body {
+  margin: 0;
+  font-family: 'OrbitaRota', monospace;
+  -webkit-font-smoothing: none;
+}
+
+#gui {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background: #0b0e1a url('/assets/Sprites/Backgrounds/bg_menu.png') center / cover no-repeat;
+}
+
+/* pixel art: sharp edges */
+img,
+#gui,
+button,
+.panel {
+  image-rendering: pixelated;
+}
+
+.title {
+  height: 9rem;
+  margin-bottom: 2rem;
+}
+
+/* Buttons: 9-slice (border-image) with the steel plate */
+#gui button,
+#pauseMenu button {
+  width: 22rem;
+  height: 5rem;
+  font-family: 'OrbitaRota', monospace;
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: #f4f1e8;
+  text-shadow: 0.2rem 0.2rem 0 #131021;
+  background: none;
+  border: 1.5rem solid transparent;
+  border-image: url('/assets/Sprites/UI/button.png') 6 fill / 1.5rem stretch;
+  padding: 0;
+  cursor: pointer;
+}
+
+#gui button:hover,
+#pauseMenu button:hover {
+  color: #ffd84a;
+  filter: brightness(1.25);
+}
+
+/* Panel: 9-slice with the steel frame */
+.panel {
+  padding: 1rem 2rem;
+  background: #1a1827;
+  border: 2.25rem solid transparent;
+  border-image: url('/assets/Sprites/UI/panel.png') 9 / 2.25rem stretch;
+}
+
+/* Terminal text (Game Over / Victory) */
+.terminal {
+  width: 60rem;
+  min-height: 14rem;
+  font-family: 'VT323', monospace;
+  font-size: 2.6rem;
+  line-height: 1.3;
+  color: #33ff66;
+  text-shadow: 0.15rem 0 0 #000, -0.15rem 0 0 #000, 0 0.15rem 0 #000, 0 -0.15rem 0 #000;
+  white-space: pre;
+}
+
+/* blinking cursor */
+.terminal::after {
+  content: '_';
+  animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.buttons {
+  display: flex;
+  gap: 2rem;
+}
+
+.buttons[hidden] {
+  display: none;
+}
+
+/* Game Over / Victory: text at the bottom on a black strip */
+#gui.gameover,
+#gui.victory {
+  justify-content: flex-end;
+}
+
+.console {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 0 3rem;
+  background: #0b0a14;
+  border-top: 0.4rem solid #d65c00;
+}
+
+#gui.gameover {
+  background-image: url('/assets/Sprites/Backgrounds/bg_gameover.png');
+}
+
+#gui.victory {
+  background-image: url('/assets/Sprites/Backgrounds/bg_victory.png');
+}

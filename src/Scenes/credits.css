@@ -1,0 +1,27 @@
+/* Credits: two columns */
+.credits {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.8rem 2.5rem;
+  font-family: 'VT323', monospace;
+  font-size: 2.3rem;
+  color: #f4f1e8;
+}
+
+.credits .label {
+  font-family: 'OrbitaRota', monospace;
+  font-size: 1.4rem;
+  color: #f0a020;
+  align-self: center;
+}
+
+/* assets sources */
+.credits .assets {
+  grid-column: 1 / 3;
+  margin: 0.4rem 0 0;
+  padding-top: 0.8rem;
+  border-top: 0.2rem solid #404249;
+  font-size: 1.8rem;
+  line-height: 1.3;
+  color: #a5a3a0;
+}
